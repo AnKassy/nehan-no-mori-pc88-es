@@ -1,0 +1,71 @@
+# --- El juego y cualquier imagen o dump suyo: NUNCA se suben ---
+# Discos
+*.d88
+*.D88
+*.d77
+*.dsk
+*.2d
+*.2D
+*.dim
+*.fdi
+*.hdm
+*.nfd
+*.td0
+*.xdf
+# Cintas (el original salió en casete)
+*.t88
+*.cmt
+*.cas
+# ROM del sistema y del emulador
+*.rom
+*.ROM
+roms/
+# Emulador (QUASI88 y similares)
+*.AppImage
+*.sta
+
+# --- Texto original del juego (la traducción publicada no lo lleva) ---
+NORMALIZADO_ORIGINAL.txt
+traduccion_local*.tsv
+traduccion_completa*.tsv
+
+# --- Paquetes comprimidos (no subas el zip de la carpeta dentro de sí misma) ---
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# --- Salidas que genera construir.py (el .ips va como adjunto de una Release) ---
+*.ips
+*_informe.tsv
+*_traduccion_efectiva.tsv
+pendientes*.tsv
+
+# --- Carpetas y copias de trabajo ---
+work_dump/
+*.bak
+*.orig
+inventario_cadenas.tsv
+inventario_archivos.tsv
+inventario_entrada.tsv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- Sistema y editores ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
