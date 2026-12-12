@@ -14,6 +14,11 @@ fuentes) está en [`docs/MANIFEST.md`](docs/MANIFEST.md) §1; también en [VNDB]
 - Traducido el texto de los 5 programas BASIC. Lo que no cubre está en [`docs/MANIFEST.md`](docs/MANIFEST.md) §4.
 - Probado en el emulador **QUASI88**.
 
+<img width="640" height="400" alt="NNM_es0000" src="https://github.com/user-attachments/assets/63be108b-c96e-4e85-bdca-e179e7a76b58" />
+<img width="640" height="400" alt="NNM_es0005" src="https://github.com/user-attachments/assets/b4200950-9bb2-44e0-8bba-4090598020ad" />
+<img width="640" height="400" alt="NNM_es0006" src="https://github.com/user-attachments/assets/fe290aa9-f01c-492d-87c2-f416451cca11" />
+<img width="640" height="400" alt="NNM_es0009" src="https://github.com/user-attachments/assets/2f5a1916-296f-4470-8255-c8c674f66573" />
+
 ## Cómo usarlo
 
 Necesitas Python **3.7 o superior** (solo biblioteca estándar) y tu `NNM.d88` **original, sin modificar**
