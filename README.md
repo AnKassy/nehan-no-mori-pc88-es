@@ -35,6 +35,8 @@ El original nunca se modifica. Si el disco no es el esperado, el script se detie
 Abre `NNM_es.d88` en un emulador de PC-8801 como **QUASI88** (hacen falta las ROM del sistema, que no se
 distribuyen aquí).
 
+También hay un parche .ips en Releases. Aplícalo solo sobre el .d88 original, con Flips, Rom Patcher JS o tu herramienta habitual.
+
 ## Cosas que debes saber al jugar
 
 - **Escribes frases libres** de hasta 23 caracteres. El juego elimina los espacios y busca cada palabra clave *dentro*
